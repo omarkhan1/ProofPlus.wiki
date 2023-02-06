@@ -14,7 +14,7 @@ The user should activate your python virtual enviroment by themselves (source en
 
 Install the necessary dependencies with "pip install -r requirements.txt"
 
-The user can use the sentiment analysis model (python3 sentimentanalysis/svc.py) Verify that the sentimentanalysis folder has the file model.sav in it
+The user can use the sentiment analysis model (python3 sentimentanalysis/svc.py) to verify that the sentimentanalysis folder has the file model.sav in it
 
 Run the server with command "python3 app.py"
 
