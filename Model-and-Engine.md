@@ -17,4 +17,8 @@ User mainly interact with the front end. The voice recorded by the recorder modu
 
 # Block Diagram
 The block diagram is based on the above description of components.
-(Picture TBD)
+
+![](https://github.com/omarkhan1/ProofPlus/blob/main/flowchart.png)
+
+## Audio Recorder
+It is implemented using Android APIs and system recorder. There should be noise removal to some extent to simplify future steps.
