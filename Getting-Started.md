@@ -1,9 +1,8 @@
-**Front end**
+# Front end
 
 Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj to open the Kotlin project. On the right-bottom of the screen the user can hit a mic icon to recite and it appears in real time on the app UI. Then the user can click "done" button at the right-bottom of the screen to search for matches. The user can receive multiple matches and they can click on one to navigate to a surah view and continue reading from there. 
 
-
-**Bach end**
+# Back end
 
 The suer can clone the github repo to local to run the app through their chosen server.
 
@@ -19,8 +18,7 @@ The user can use the sentiment analysis model (python3 sentimentanalysis/svc.py)
 
 Run the server with command "python3 app.py"
 
-
-**Third-Party Dependencies**
+# Third-Party Dependencies
 
 Quran API  https://alquran.cloud/api
 
@@ -28,7 +26,7 @@ Go(version 1.18)  https://go.dev/dl/
 
 federated learning references  https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
 
-**Novel Functionality**
+# Novel Functionality
 
 federate learning: 
 Definition: A machine learning process which enables mobile phones to collaboratively learn a shared prediction model while keeping all the training data on device. 
