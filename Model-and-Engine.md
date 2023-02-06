@@ -20,5 +20,22 @@ The block diagram is based on the above description of components.
 
 ![](https://github.com/omarkhan1/ProofPlus/blob/main/flowchart.png)
 
-## Audio Recorder
-It is implemented using Android APIs and system recorder. There should be noise removal to some extent to simplify future steps.
+## Front end components
+There are three pages, each feature a component. The signal sent from the back end always triggers a switch to the next page, while user can always manually switch back to recorder page.
+
+### Audio Recorder
+*In skeletal version, it is simply implemented with Android APIs and system recorder.
+*When upgrading to MVP, there should be noise removal to some extent to simplify future steps.
+
+### Selection and Quran reader
+* Skeletal: the display should be right-to-left, but the logic outside text display (i.e. button placement) must still be left-to-right.
+* Diacritics, not commonly used in most modern Arabic texts, must be correctly displayed in MVP.
+
+Main difficulties of both pages are display of Classical Arabic script. I am not sure if existing Android widgets and OpenType fonts may be used to give a satisfyingly enough typography, and if not, the implementation of TeX Quran package (https://ctan.org/pkg/quran) may be used as a reference.
+
+## Back end components
+## Soft clustering ML model
+* Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
+* MVP: The model is fine-tuned with data from more recordings.
+
+## Quran Database
