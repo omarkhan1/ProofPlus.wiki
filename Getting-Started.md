@@ -24,6 +24,8 @@ Quran API  https://alquran.cloud/api
 
 Go(version 1.18)  https://go.dev/dl/
 
+Quranenc database  https://quranenc.com/en/home
+
 federated learning references  https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
 
 # Novel Functionality
