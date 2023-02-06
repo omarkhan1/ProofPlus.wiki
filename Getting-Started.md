@@ -1,1 +1,2 @@
-Welcome to the quran.ai wiki!
+Front end
+
