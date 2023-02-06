@@ -1,5 +1,7 @@
 Table of Contents
 
+[[Getting Started|Link Text]]
+
 1. [Getting Started](https://github.com/quran.ai/wiki/Getting-Started)
 2. [Model and Engine](https://github.com/quran.ai/wiki/Model-and-Engine)
 3. [APIs and Controller](https://github.com/quran.ai/wiki/APIs-and-Controller)
