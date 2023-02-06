@@ -34,8 +34,9 @@ There are three pages, each feature a component. The signal sent from the back e
 Main difficulties of both pages are display of Classical Arabic script. I am not sure if existing Android widgets and OpenType fonts may be used to give a satisfyingly enough typography, and if not, the implementation of TeX Quran package (https://ctan.org/pkg/quran) may be used as a reference.
 
 ## Back end components
-## Soft clustering ML model
+### Soft clustering ML model
 * Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
 * MVP: The model is fine-tuned with data from more recordings.
 
-## Quran Database
+### Quran Database
+The database stores the text of all Quranic verses, with each one given a unique ID. It should be completed in Skeletal product.
