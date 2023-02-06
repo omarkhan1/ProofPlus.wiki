@@ -34,7 +34,7 @@ federated learning references and data source https://ai.googleblog.com/2017/04/
 
 federate learning: 
 Definition: A machine learning process which enables mobile phones to collaboratively learn a shared prediction model while keeping all the training data on device. 
-Process: 
+Process: Our app first downloads the current model and feeds it with our mobile device data, such as the user's favorite chapter, and update the model with this data. 
 
 
 
