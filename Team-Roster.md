@@ -1,7 +1,7 @@
-Omar
-Salik
-Abdullah
-Raiyan
-Ethan
-Haoran
-Weijia
+* Omar
+* Salik
+* Abdullah
+* Raiyan
+* Ethan
+* Haoran
+* Weijia
