@@ -8,6 +8,7 @@ Front end of the app has the following components:
   * Voice recording
   * Verse selection
   * Quran reader
+
 The back end has the following components:
 * Database of Quranic verses
 * Soft clustering ML model
