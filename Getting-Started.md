@@ -5,33 +5,34 @@ Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj t
 
 **Bach end**
 
-Clone the github repo to the machine that you wish to run the server on.
+The suer can clone the github repo to local to run the app through their chosen server.
 
-Open up a new bash terminal with backend as the current directory (cd quran.ai/backend)
+Open up a new bash terminal through the current directory (cd quran.ai/backend)
 
-Initialize a python virtual environment (python3 -m venv env)
+A python virtual environment is necessary for package usage (python3 -m venv env)
 
-Activate your python virtual enviroment (source env/bin/activate)
+The user should activate your python virtual enviroment by themselves (source env/bin/activate)
 
-Install the necessary dependencies (pip install -r requirements.txt)
+Install the necessary dependencies with "pip install -r requirements.txt"
 
-Create the sentiment analysis model (python3 sentimentanalysis/svc.py)
+The user can use the sentiment analysis model (python3 sentimentanalysis/svc.py) Verify that the sentimentanalysis folder has the file model.sav in it
 
-Note: Make sure the machine has at least 200 MB of space for the sentiment analysis model.
-
-Verify that the sentimentanalysis folder has the file model.sav in it.
-
-Run the server (python3 app.py)
+Run the server with command "python3 app.py"
 
 
 **Third-Party Dependencies**
 
-Quran API
+Quran API  https://alquran.cloud/api
 
-Go(version 1.18)
+Go(version 1.18)  https://go.dev/dl/
 
+federated learning references  https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
 
 **Novel Functionality**
+
+federate learning: 
+Definition: A machine learning process which enables mobile phones to collaboratively learn a shared prediction model while keeping all the training data on device. 
+Process: 
 
 
 
