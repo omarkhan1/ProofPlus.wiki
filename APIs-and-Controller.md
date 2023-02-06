@@ -1,5 +1,5 @@
 
-APIs and Controllers Documentation 
+## ### APIs and Controllers Documentation: 
 
 To ensure seamless communication between the front-end and the engine, our application will make use of a RESTful API design. The following section describes the various APIs that will be utilized in our application:
 
@@ -20,7 +20,7 @@ By utilizing these APIs and the custom-built controller, our application will en
 
 
 
-list and describe apis
+# List of APIs detailed 
 
 Quran API  https://alquran.cloud/api
 
