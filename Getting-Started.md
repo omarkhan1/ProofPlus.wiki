@@ -4,13 +4,13 @@ Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj t
 
 # Back end
 
-The suer can clone the github repo to local to run the app through their chosen server.
+The user may clone the github repo to local to run the app through their chosen server.
 
 Open up a new bash terminal through the current directory (cd quran.ai/backend)
 
 A python virtual environment is necessary for package usage (python3 -m venv env)
 
-The user should activate your python virtual enviroment by themselves (source env/bin/activate)
+The user should activate your python virtual environment by themselves (source env/bin/activate)
 
 Install the necessary dependencies with "pip install -r requirements.txt"
 
