@@ -4,5 +4,24 @@ Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj t
 
 **Bach end**
 
+Clone the github repo to the machine that you wish to run the server on.
+
+Open up a new bash terminal with backend as the current directory (cd quran.ai/backend)
+
+Initialize a python virtual environment (python3 -m venv env)
+
+Activate your python virtual enviroment (source env/bin/activate)
+
+Install the necessary dependencies (pip install -r requirements.txt)
+
+Create the sentiment analysis model (python3 sentimentanalysis/svc.py)
+
+Note: Make sure the machine has at least 200 MB of space for the sentiment analysis model.
+
+Verify that the sentimentanalysis folder has the file model.sav in it.
+
+Run the server (python3 app.py)
+
+
 
 
