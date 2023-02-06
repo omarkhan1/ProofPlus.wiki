@@ -2,10 +2,14 @@ Storymap copy
 (TBD)
 
 # Components
-The app has the following components:
+Front end of the app has the following components:
 * Audio recorder (Calling Android API)
-* Soft-clustering ML model
 * User Interface, with three different pages:
   * Voice recording
   * Verse selection
   * Quran reader
+The back end has the following components:
+* Database of Quranic verses
+* Soft clustering ML model
+
+User mainly interact with the front end. The voice recorded by the recorder module is being sent to the back end to do soft classification. The three most probable category codes are then used to look up to get the verse text, which are sent to front end for rendering. After user made a selection, the frontend then sent another request to get the entire verse to display.
