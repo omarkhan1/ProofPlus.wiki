@@ -22,6 +22,15 @@ Verify that the sentimentanalysis folder has the file model.sav in it.
 
 Run the server (python3 app.py)
 
+**Third-Party Dependencies**
+
+Quran API
+
+Go(version 1.18)
+
+**Novel Functionality**
+
+
 
 
 
