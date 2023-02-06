@@ -14,3 +14,7 @@ The back end has the following components:
 * Soft clustering ML model
 
 User mainly interact with the front end. The voice recorded by the recorder module is being sent to the back end to do soft classification. The three most probable category codes are then used to look up to get the verse text, which are sent to front end for rendering. After user made a selection, the frontend then sent another request to get the entire verse to display.
+
+# Block Diagram
+The block diagram is based on the above description of components.
+(Picture TBD)
