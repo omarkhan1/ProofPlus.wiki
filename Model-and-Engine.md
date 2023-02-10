@@ -30,6 +30,9 @@ There are two components in the front page. There is an audio recorder to record
 * In skeletal version, it is simply implemented with Android APIs and system recorder.
 * When upgrading to MVP, there should be noise removal to some extent to simplify future steps.
 
+#### Recommendation
+The recommended verses are pushed by the back end. When users click on them, the app will directly jump to Quran reader page to view the entire chapter.
+
 ### Selection and Quran reader
 * Skeletal: the display should be right-to-left, but the logic outside text display (i.e. button placement) must still be left-to-right.
 * Diacritics, not commonly used in most modern Arabic texts, must be correctly displayed in MVP.
@@ -47,4 +50,4 @@ This model is trained from existing Quran recordings, and used to compare the re
 The database stores the text of all Quranic verses, with each one given a unique ID. It should be completed in Skeletal product.
 
 ### Recommendation model
-The model collects the verses recorded by all users, and judge their popularity. 
+The model collects the verses recorded by all users, and judge their popularity. Then, the system will recommend some verses for users to select, based on relative popularity and the progress of Islamic calendar, on which Quran reciting is based.
