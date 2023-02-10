@@ -19,4 +19,6 @@ Quran API  https://alquran.cloud/api
 
 Go(version 1.18)  https://go.dev/dl/
 
+Spotify https://open.spotify.com/artist/18uksVK8OCPulqApVcmVRr
+
 federated learning references and data source https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
