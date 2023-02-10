@@ -22,7 +22,7 @@ Run the server with command "python3 app.py"
 
 Quran API  https://alquran.cloud/api
 
-Nylas API https://info.nylas.com/email.html?utm_source=google&utm_medium=paidsearch&utm_campaign=112022-email-p1-search&utm_source=google&utm_medium=cpc&utm_campaign=18856280792&utm_content=144385141418&utm_term=email%20api&gclid=CjwKCAiA85efBhBbEiwAD7oLQIchbUz7HRGXJghXstSG5oCHFibS_INgbT7vNv-8Hgg31dAAy3ZF3xoCF5wQAvD_BwE
+SendGRid email API https://docs.sendgrid.com/api-reference/mail-send/mail-send
 
 Go(version 1.18)  https://go.dev/dl/
 
