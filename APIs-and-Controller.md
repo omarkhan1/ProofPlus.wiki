@@ -4,6 +4,8 @@ To ensure seamless communication between the front-end and the engine, our appli
 
 Quran API: This API provides access to a large database of information related to the Quran, including verse translations, audio recitations, and related metadata. The API supports various query parameters that allow users to retrieve information on specific verses, including the verse text, chapter, and translation information.
 
+Nylas email API: This API can send our data to user email weekly. 
+
 In addition to the above APIs, our application will also make use of a custom-built controller that will manage the communication between the front-end and the engine. This controller will handle the following tasks:
 
 Data retrieval and display: The controller will receive the relevant information from the Quran API and will then display it on the front-end for the user.
@@ -16,6 +18,8 @@ By utilizing these APIs and the custom-built controller, our application will en
 ### List of APIs detailed 
 
 Quran API  https://alquran.cloud/api
+
+Nylas API https://info.nylas.com/email.html?utm_source=google&utm_medium=paidsearch&utm_campaign=112022-email-p1-search&utm_source=google&utm_medium=cpc&utm_campaign=18856280792&utm_content=144385141418&utm_term=email%20api&gclid=CjwKCAiA85efBhBbEiwAD7oLQIchbUz7HRGXJghXstSG5oCHFibS_INgbT7vNv-8Hgg31dAAy3ZF3xoCF5wQAvD_BwE
 
 Go(version 1.18)  https://go.dev/dl/
 
