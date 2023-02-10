@@ -22,6 +22,8 @@ Run the server with command "python3 app.py"
 
 Quran API  https://alquran.cloud/api
 
+Google text-to-speech API https://cloud.google.com/speech-to-text?utm_source=google&utm_medium=cpc&utm_campaign=na-US-all-en-dr-bkws-all-all-trial-p-dr-1605212&utm_content=text-ad-none-any-DEV_c-CRE_553504919033-ADGP_Desk%20%7C%20BKWS%20-%20PHR%20%7C%20Txt%20~%20AI%20%26%20ML%20~%20Speech-to-Text_Speech%20to%20Text_General-KWID_43700066945310939-kwd-307155559603&utm_term=KW_google%20speech-ST_google%20speech&gclid=EAIaIQobChMIiM-ci9SL_QIVbvbjBx0xWgL9EAAYASAAEgIrc_D_BwE&gclsrc=aw.ds
+
 Go(version 1.18)  https://go.dev/dl/
 
 federated learning references and data source https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
