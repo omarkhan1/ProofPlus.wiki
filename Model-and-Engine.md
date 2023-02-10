@@ -1,5 +1,6 @@
-Storymap copy
-(TBD)
+# Storymap
+
+<img width="1151" alt="storymapofQuranAI" src="https://user-images.githubusercontent.com/73847157/218205718-f5408ee3-5a64-41ab-836c-1c09a6888b2c.png">
 
 # Components
 Front end of the app has the following components:
