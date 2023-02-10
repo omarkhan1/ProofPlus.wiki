@@ -23,9 +23,12 @@ The block diagram is based on the above description of components.
 ## Front end components
 There are three pages, each feature a component. The signal sent from the back end always triggers a switch to the next page, while user can always manually switch back to recorder page.
 
-### Audio Recorder
-*In skeletal version, it is simply implemented with Android APIs and system recorder.
-*When upgrading to MVP, there should be noise removal to some extent to simplify future steps.
+### Front Page
+There are two components in the front page. There is an audio recorder to record audio of Quran recitation, which is fed to the backend for audio matching and further processes. In addition, there will also be recommendations below it based on the most recited verse in the area.
+
+#### Specifications for Audio Recorder
+* In skeletal version, it is simply implemented with Android APIs and system recorder.
+* When upgrading to MVP, there should be noise removal to some extent to simplify future steps.
 
 ### Selection and Quran reader
 * Skeletal: the display should be right-to-left, but the logic outside text display (i.e. button placement) must still be left-to-right.
@@ -34,9 +37,14 @@ There are three pages, each feature a component. The signal sent from the back e
 Main difficulties of both pages are display of Classical Arabic script. I am not sure if existing Android widgets and OpenType fonts may be used to give a satisfyingly enough typography, and if not, the implementation of TeX Quran package (https://ctan.org/pkg/quran) may be used as a reference.
 
 ## Back end components
-### Soft clustering ML model
+### Voice comparison model
+This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. To accomodate the variable lengths of recording, an RNN model should be used
+
 * Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
-* MVP: The model is fine-tuned with data from more recordings.
+* MVP: The model is fine-tuned with data from more recordings and more chapters.
 
 ### Quran Database
 The database stores the text of all Quranic verses, with each one given a unique ID. It should be completed in Skeletal product.
+
+### Recommendation model
+The model collects the verses recorded by all users, and judge their popularity. 
