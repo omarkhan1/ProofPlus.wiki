@@ -4,7 +4,7 @@ To ensure seamless communication between the front-end and the engine, our appli
 
 Quran API: This API provides access to a large database of information related to the Quran, including verse translations, audio recitations, and related metadata. The API supports various query parameters that allow users to retrieve information on specific verses, including the verse text, chapter, and translation information.
 
-Nylas email API: This API can send our data to user email weekly. 
+SendGrid email API: This API can send our data to user email weekly. 
 
 In addition to the above APIs, our application will also make use of a custom-built controller that will manage the communication between the front-end and the engine. This controller will handle the following tasks:
 
