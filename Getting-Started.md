@@ -28,6 +28,9 @@ federated learning references and data source https://ai.googleblog.com/2017/04/
 
 # Novel Functionality
 
+self-implemented audio comparison system:
+Enabled by Python, we implement audio comparison system to compare human-recorded audio and downloaded Quran recitation. This is helpful to us to locate the chapter and verse number. 
+
 federate learning: 
 Definition: A machine learning process which enables mobile phones to collaboratively learn a shared prediction model while keeping all the training data on device. 
 Process: Our app first downloads the current model and feeds it with our mobile device data, such as the user's favorite chapter, and update the model with this data. 
