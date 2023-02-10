@@ -38,7 +38,6 @@ Definition: A machine learning process which enables mobile phones to collaborat
 Process: Our app first downloads the current model and feeds it with our mobile device data, such as the user's favorite chapter, and update the model with this data. 
 
 
-<img width="1151" alt="storymapofQuranAI" src="https://user-images.githubusercontent.com/73847157/218205718-f5408ee3-5a64-41ab-836c-1c09a6888b2c.png">
 
 
 
