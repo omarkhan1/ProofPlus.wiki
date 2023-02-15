@@ -1,6 +1,7 @@
 # Storymap
 
-<img width="1151" alt="storymapofQuranAI" src="https://user-images.githubusercontent.com/73847157/218205718-f5408ee3-5a64-41ab-836c-1c09a6888b2c.png">
+<img width="1080" alt="1a" src="https://user-images.githubusercontent.com/73847157/218907996-776deb66-d08c-4e92-af8a-90c65070ab3a.png">
+
 
 # Components
 Front end of the app has the following components:
