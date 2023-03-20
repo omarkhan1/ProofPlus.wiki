@@ -27,15 +27,19 @@ After the recording is finished, a screen pops up that notifies the user that th
 
 ![image](https://user-images.githubusercontent.com/73867753/226404305-2db47c04-a4b3-43c9-9286-c2a699644ffa.png)
 
-
+After the audio is done being processed, the screen will show the top 3 matches to the audio recording. There is also an option to see more possible matches. Once the user selects the best match, they are prompted to confirm their choice of best matching verse. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
 
 ### Query information 
 
 ![image](https://user-images.githubusercontent.com/73867753/226404564-2bad76a8-70f1-487e-826f-7d40c471208c.png)
 
+The display screen shows the verse that was confirmed by the user on the last screen. The user has options to read, listen, or make a note about the verse. All these options are clear to the user by the placement of the large text displaying the verse and the buttons giving the option to listen or make a note. 
+
 ### Weekly Newsletter Sign up 
 
 ![image](https://user-images.githubusercontent.com/73867753/226404834-c92a74dd-d932-47b3-b15a-2956eb06ae0c.png)
+
+After a user completes their first search query, the platform will display a page that asks the user if they would like to sign up to join the weekly newsletter. The user has options to opt in (yes!) or opt out (no) of the program. These options are clearly marked for the user and the language makes the intent for each option clear. We put the yes button before the no button for simplicity and intuitive design. 
 
 
 
