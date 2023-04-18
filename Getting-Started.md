@@ -9,7 +9,7 @@ For the email feature to work, you will need to set up a Firebase project. Simpl
 First login or create a gmail account that you want to send emails from. Then follow the tutorial found [here](https://www.youtube.com/watch?v=zxFXnLEmnb4). Then put the password you generate from the video and your email in a file `password.py` in `email_feature` and save them as `sender_in` and `password_in`.
 
 ## Heroku Setup
-
+Login to heroku or create account. Go to your [dashbord](https://dashboard.heroku.com/apps). Then click new and create new app in the right hand corner. Add a name and choose a location for your server. Once this has been created, click on the app in the dashboard and go to the settings page. Scroll down to the buildpack section and add python. Then add the subdir buildpack by following the directions [here](https://github.com/timanovsky/subdir-heroku-buildpack). Make one app for the general backend that builds in the `backend` folder. Make another app for the email backend that builds in the `email_feature` folder. Make sure that you change the api calls in the frontend to call the new urls generated from your apps.
 
 
 # Frontend
@@ -27,8 +27,11 @@ First login or create a gmail account that you want to send emails from. Then fo
 * `smtplib`
 * `flask`
 * `flask_restful`
+* `tensorflow`
+* `pydub`
 
 ## Frontend
+*
 
 
 
