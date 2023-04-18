@@ -1,52 +1,32 @@
-# Front end
-
-Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj to open the Kotlin project. On the right-bottom of the screen the user can hit a mic icon to recite and it appears in real time on the app UI. Then the user can click "done" button at the right-bottom of the screen to search for matches. The user can receive multiple matches and they can click on one to navigate to a surah view and continue reading from there. 
-
-
 # Backend
-The necessary external packages and libraries for the backend are in the two '''requirements.txt'''
+## Dependencies
+The necessary external packages and libraries for the backend are in the two `requirements.txt` files in the `email_feature` and `backend` folders. In order to install these packages using the command `pip install -r requirements.txt`, in the folder where you have the file `requirements.txt` downloaded. When you have all of these packages installed and you want to run either the main backend or the email_feature backend, simply run the line `python app.py` in the terminal while in the correct folder. 
+
+## Firebase Setup
+For the email feature to work, you will need to set up a Firebase project. Simply head to the [firebase website](https://firebase.google.com/) and login with a Google account. Then head to the [console](https://console.firebase.google.com/u/0/). Click create project and enter a name for the project and check no for having Google analytics. Then when on your project homepage, click the build drop down menu on the left and then click realtime database. Once that page has opened, click create database. When the form opens up, choose whatever server location you want and then choose Start in test mode. Once the database has been created, head to the settings wheel in the top left corner. Then go to Service Accounts. Choose python as your language and click Generate New Private Key, and download that key to your `email_feature` folder. You must now the function `reset_verse_counts()` in `email_feature/sender.py`, which can be done by commenting out line 92 and running `python sender.py` in the terminal in your `email_feature` folder. Then uncomment line 92. Lastly change line 32 in `email_feature/sender.py` so that you use the correct `databaseURL, which will be hyperlinked in the middle of your screen your realtime database page. Your firebase database will now be fully setup.
+
+## Email Setup
+First login or create a gmail account that you want to send emails from. Then follow the tutorial found [here](https://www.youtube.com/watch?v=zxFXnLEmnb4). Then put the password you generate from the video and your email in a file `password.py` in `email_feature` and save them as `sender_in` and `password_in`.
+
+## Heroku Setup
 
 
 
+# Frontend
 
 
-
-# Back end
-
-The user may clone the github repo to local to run the app through their chosen server.
-
-Open up a new bash terminal through the current directory (cd quran.ai/backend)
-
-A python virtual environment is necessary for package usage (python3 -m venv env)
-
-The user should activate your python virtual environment by themselves (source env/bin/activate)
-
-Install the necessary dependencies with "pip install -r requirements.txt"
-
-The user can use the sentiment analysis model (python3 sentimentanalysis/svc.py) to verify that the sentimentanalysis folder has the file model.sav in it
-
-Run the server with command "python3 app.py"
 
 # Third-Party Dependencies
+## Model
+* training data (https://everyayah.com/recitations_ayat.html)
 
-Quran API  https://alquran.cloud/api
-
-SendGRid email API https://docs.sendgrid.com/api-reference/mail-send/mail-send
-
-Go(version 1.18)  https://go.dev/dl/
-
-Spotify https://open.spotify.com/artist/18uksVK8OCPulqApVcmVRr
-
-federated learning references and data source https://ai.googleblog.com/2017/04/federated-learning-collaborative.html
-
-# Novel Functionality
-
-self-implemented audio comparison system:
-Enabled by Python, we implement audio comparison system to compare human-recorded audio and downloaded Quran recitation. This is helpful to us to locate the chapter and verse number. 
-
-federate learning: 
-Definition: A machine learning process which enables mobile phones to collaboratively learn a shared prediction model while keeping all the training data on device. 
-Process: Our app first downloads the current model and feeds it with our mobile device data, such as the user's favorite chapter, and update the model with this data. 
+## Backend (version info found in `requirement.txt` files and all requirements can be installed with pip)
+* `firebase_admin`
+* `numpy`
+* `ssl`
+* `smtplib`
+* `flask`
+* `flask_restful`
 
 
 
