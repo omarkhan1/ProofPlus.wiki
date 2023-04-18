@@ -4,5 +4,8 @@
 ## Raiyan
 ## Ethan
 Helped design backend and email APIs and communicated with frontend team to discuss what they wanted and how to properly use the APIs. Wrote code for said APIs and integrated model into the backend API. Also deployed both APIs to heroku and created the scheduled task on heroku to send weekly emails with the most popular verses. Also filled firebase database with verses.
+
 ## Haoran
+
 ## Weijia
+Helped settling on application design (using RNN and classification algorithm) and divided the work. Tested different meta-parameters for training, settled on the specific design and trained the model with peak loss 1.3 and accuracy 0.67. Wrote sample code to call the model that is integrated into the Heroku backend. Also helped during the design of frontend UI.
