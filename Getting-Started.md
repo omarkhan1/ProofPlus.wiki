@@ -26,9 +26,9 @@ Login to heroku or create account. Go to your [dashbord](https://dashboard.herok
 
 
 # Frontend
-(TBD)
+This project use Android API version 33 and Kotlin compiler with target being JVM version 8.
 
-
+The dependencies and compilation can be automatically handled by Android Studio. It is only necessary to open the [`QuranAI`](https://github.com/omarkhan1/ProofPlus/tree/main/QuranAI) folder in Android Studio, and the rest will automatically be configured by the IDE.
 
 
 
