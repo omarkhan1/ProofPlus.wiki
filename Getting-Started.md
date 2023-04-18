@@ -29,6 +29,7 @@ Login to heroku or create account. Go to your [dashbord](https://dashboard.herok
 * `flask_restful`
 * `tensorflow`
 * `pydub`
+* `gunicorn`
 
 ## Frontend
 *
