@@ -1,5 +1,6 @@
 ## Omar
 ## Salik
+Worked on integrating application frontend and backend. Developed functionality for passing the user recorded Quranic verse to the backend machine learning model, and displaying the results for the user to select from.
 ## Abdullah
 Helped design the app frontend and developed the voice recorder that takes in the user's Quranic verse recording and saves it onto the device. Also helped create the UI for displaying the results and the in-built Quran reader.
 ## Raiyan
