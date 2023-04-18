@@ -3,12 +3,6 @@
 <img width="1080" alt="1a" src="https://user-images.githubusercontent.com/73847157/218907996-776deb66-d08c-4e92-af8a-90c65070ab3a.png">
 
 
-
-# Block Diagram
-The block diagram is based on the above description of components.
-
-![](https://github.com/omarkhan1/ProofPlus/blob/main/flowchart.png)
-
 # Components
 Front end of the app has the following components:
 * Audio recorder (Calling Android API)
@@ -23,7 +17,12 @@ The back end has the following components:
 
 User mainly interact with the front end. The voice recorded by the recorder module is being sent to the back end to do soft classification. The three most probable category codes are then used to look up to get the verse text, which are sent to front end for rendering. After user made a selection, the frontend then sent another request to get the entire verse to display.
 
-## Front end components
+## Block Diagram
+The block diagram is based on the above description of components.
+
+![](https://github.com/omarkhan1/ProofPlus/blob/main/flowchart.png)
+
+## Frontend
 There are three pages, each feature a component. The signal sent from the back end always triggers a switch to the next page, while user can always manually switch back to recorder page.
 
 ### Front Page
@@ -42,7 +41,7 @@ The recommended verses are pushed by the back end. When users click on them, the
 
 Main difficulties of both pages are display of Classical Arabic script. I am not sure if existing Android widgets and OpenType fonts may be used to give a satisfyingly enough typography, and if not, the implementation of TeX Quran package (https://ctan.org/pkg/quran) may be used as a reference.
 
-## Back end components
+## Backend
 ### Voice comparison model
 This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. An RNN model is used to accommodate the varying lengths of recording.
 
