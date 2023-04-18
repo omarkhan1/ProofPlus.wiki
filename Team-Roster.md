@@ -1,8 +1,8 @@
 ## Omar
 ## Salik
-Worked on integrating application frontend and backend. Developed functionality for passing the user recorded Quranic verse to the backend machine learning model, and displaying the results for the user to select from.
+Worked on integrating application frontend and backend. Developed functionality for passing the user recorded Quranic verse to the backend machine learning model, and displaying the results for the user to select from. Also worked on to in-built Quran reader and recitation playback functionality
 ## Abdullah
-Helped design the app frontend and developed the voice recorder that takes in the user's Quranic verse recording and saves it onto the device. Also helped create the UI for displaying the results and the in-built Quran reader.
+Helped design the app frontend and developed the voice recorder that takes in the user's Quranic verse recording and saves it onto the device. Also helped create the UI for displaying the results and the in-built Quran reader and recitation playback.
 ## Raiyan
 ## Ethan
 Helped design backend and email APIs and communicated with frontend team to discuss what they wanted and how to properly use the APIs. Wrote code for said APIs and integrated model into the backend API. Also deployed both APIs to heroku and created the scheduled task on heroku to send weekly emails with the most popular verses. Also filled firebase database with verses.
