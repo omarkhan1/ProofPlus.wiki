@@ -43,13 +43,16 @@ Main difficulties of both pages are display of Classical Arabic script. I am not
 
 ## Back end components
 ### Voice comparison model
-This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. To accomodate the variable lengths of recording, an RNN model should be used. 
+This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. An RNN model is used to accommodate the varying lengths of recording.
 
 * Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
 * MVP: The model is fine-tuned with data from more recordings and more chapters.
 
-### Quran Database
-The database stores the text of all Quranic verses, with each one given a unique ID. It should be completed in Skeletal product.
+
+![Structure of neural network used](https://user-images.githubusercontent.com/34878339/232897288-d3dabfca-988d-4739-8e0a-59a09af93372.png)
+
+### Quran Verse Offset Data
+The backend contains an array that stores the count of verses from the beginning of Quran to the start of each chapter. This offset array is used to convert category index as model output, which is one integer, into appropriate chapter and verse numbers.
 
 ### Recommendation model
 The model collects the verses recorded by all users, and judge their popularity. Then, the system will recommend some verses for users to select, based on relative popularity and the progress of Islamic calendar, on which Quran reciting is based.
