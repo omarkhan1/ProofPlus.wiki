@@ -45,6 +45,8 @@ Main difficulties of both pages are display of Classical Arabic script. I am not
 ### Voice comparison model
 This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. An RNN model is used to accommodate the varying lengths of recording.
 
+* Source of training data: (https://everyayah.com/recitations_ayat.html)
+
 * Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
 * MVP: The model is fine-tuned with data from more recordings and more chapters.
 
