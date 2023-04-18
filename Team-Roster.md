@@ -1,5 +1,5 @@
 ## Omar
-Created database table to house most popular verses using Firebase and linked the database to the frontend. Worked with Ethan to connect the database to the API for sending out weekly emails to any subscribed users. 
+Created database table to house most popular verses using Firebase and linked the database to the frontend. Added to this table every time a verse is selected on the frontend. Worked with Ethan to connect the database to the API for sending out weekly emails to any subscribed users. 
 ## Salik
 Worked on integrating application frontend and backend. Developed functionality for passing the user recorded Quranic verse to the backend machine learning model, and displaying the results for the user to select from. Also worked on to in-built Quran reader and recitation playback functionality
 ## Abdullah
