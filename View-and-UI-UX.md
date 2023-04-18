@@ -19,7 +19,11 @@ The sign in page reflects a clean and simple UI and includes fields for a user t
 
 ![image](https://user-images.githubusercontent.com/73867753/226403582-eb29d9e3-1bbc-4c35-9abf-d4420070063f.png)
 
-The record screen includes the app name, logo, and a clear mic button. To record, the user simply hits the mic button and starts recording. Once the user starts recording, a red dot shows up on the screen next to some text saying “rec” along with a red square to stop the recording. After they hit the button, it gets grayed out and only the stop button is able to be clicked. In our usability tests, we found that users had issues with figuring out whether or not to hold the button and how to even start recording. To make the recording process as easy as possible, we removed the other content on the page and put a single button for the mic. Removing the clutter of text and buttons on the screen should resolve the issues our users were having.
+The record screen includes the app name, logo, and a clear mic button.
+
+To record, the user simply [hits the mic button](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L138-L146). Then the phone will [request permission](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L76-L79) to record from the user, and [start recording.](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L337-L370)
+
+Once the user starts recording, a red dot shows up on the screen next to a timer that [shows the elapsed time,](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L393-L396) along with a red square to stop the recording. After they hit the button, it gets grayed out and only the stop button is able to be clicked. In our usability tests, we found that users had issues with figuring out whether or not to hold the button and how to even start recording. To make the recording process as easy as possible, we removed the other content on the page and put a single button for the mic. Removing the clutter of text and buttons on the screen should resolve the issues our users were having.
 
 After the recording is finished, a screen pops up that notifies the user that the audio is being processed. There are also recommended verses that show up on the screen while the user waits for the processing.
 
@@ -27,7 +31,7 @@ After the recording is finished, a screen pops up that notifies the user that th
 
 ![image](https://user-images.githubusercontent.com/73867753/226404305-2db47c04-a4b3-43c9-9286-c2a699644ffa.png)
 
-After the audio is done being processed, the screen will show the top 3 matches to the audio recording. There is also an option to see more possible matches. Once the user selects the best match, they are prompted to confirm their choice of best matching verse. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
+After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88-L116) with the maximum number being three. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
 
 ### Query information 
 
