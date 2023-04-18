@@ -4,7 +4,7 @@ Go to /frontend/quran.ai/ in the github repo and double-click quran.kotlinproj t
 
 
 # Backend
-The necessary external packages and libraries for the backend are in the two 'requirements.txt'
+The necessary external packages and libraries for the backend are in the two '''requirements.txt'''
 
 
 
