@@ -43,11 +43,9 @@ Main difficulties of both pages are display of Classical Arabic script. I am not
 
 ## Backend
 ### Voice comparison model
-This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. An RNN model is used to accommodate the varying lengths of recording.
+This model is trained from existing Quran recordings, and used to compare the recorded verse against them to get its possible locations in Quran. An RNN model is used to accommodate the varying lengths of recording. The source of training data we use is located [here.](https://everyayah.com/recitations_ayat.html)
 
-* Source of training data: (https://everyayah.com/recitations_ayat.html)
-
-* Skeletal: The model is trained with a specific voice. Support for verses from Chapter 1 and 80-114 should be prioritized, as they are the shortest. After training, the raw output array of model is desired, to give the probability distribution of all verses.
+* Skeletal: The model is [trained with a subset of the above data.](https://github.com/ethanconcannon/ProofPlus/blob/main/data_train/model_train.py#L45-L62) When using the model, the [MP3 data from the front end is received](https://github.com/omarkhan1/ProofPlus/blob/main/backend/app.py#L15-L36) and the wave, [decompressed and unified in sample rate and the number of channel,](https://github.com/omarkhan1/ProofPlus/blob/main/backend/predictor.py#L18-L51) is fed into the model. The raw output array is interpreted as probability for a recording to match to each of 6236 verses, and [The max three are selected.](https://github.com/omarkhan1/ProofPlus/blob/main/backend/predictor.py#L74-L88)
 * MVP: The model is fine-tuned with data from more recordings and more chapters.
 
 
