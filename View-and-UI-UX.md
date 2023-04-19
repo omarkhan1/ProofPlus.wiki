@@ -24,7 +24,7 @@ After the recording is finished, a screen pops up that notifies the user that th
 
 ![image](https://user-images.githubusercontent.com/73867753/226404305-2db47c04-a4b3-43c9-9286-c2a699644ffa.png)
 
-After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88) with the maximum number being three. Each item is displayed with both chapter and verse number, and a snippet for its beginning. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
+After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88) with the maximum number being three. Each item is displayed with both chapter and verse number, and a snippet for its beginning. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are [brought to the last screen](https://github.com/omarkhan1/ProofPlus/blob/de68ecdce77d102e885b9733572f64f9d12ef592/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L99) to read the corresponding section of Quran.
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L155)
 
@@ -40,7 +40,7 @@ The display screen shows the verse that was confirmed by the user on the last sc
 
 ![image](https://user-images.githubusercontent.com/73867753/226404834-c92a74dd-d932-47b3-b15a-2956eb06ae0c.png)
 
-After a user completes their first search query, the platform will display a page that asks the user if they would like to sign up to join the weekly newsletter. The user has options to opt in (yes!) or opt out (no) of the program. These options are clearly marked for the user and the language makes the intent for each option clear. We put the yes button before the no button for simplicity and intuitive design. 
+After a user completes their first search query, the platform will display a page that asks the user [if they would like to sign up](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L105) to join the weekly newsletter. The user has options to opt in (yes!) or opt out (no) of the program. These options are clearly marked for the user and the language makes the intent for each option clear. We put the yes button before the no button for simplicity and intuitive design. 
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L105)
 
