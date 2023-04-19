@@ -24,7 +24,7 @@ After the recording is finished, a screen pops up that notifies the user that th
 
 ![image](https://user-images.githubusercontent.com/73867753/226404305-2db47c04-a4b3-43c9-9286-c2a699644ffa.png)
 
-After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88-L116) with the maximum number being three. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
+After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88-L116) with the maximum number being three. Each item is displayed with both chapter and verse number, and a snippet for its beginning. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L155)
 
@@ -32,7 +32,7 @@ After the audio is done being processed, the screen will [show the top matches t
 
 ![image](https://user-images.githubusercontent.com/73867753/226404564-2bad76a8-70f1-487e-826f-7d40c471208c.png)
 
-The display screen shows the verse that was confirmed by the user on the last screen. The user has options to read, listen, or make a note about the verse. All these options are clear to the user by the placement of the large text displaying the verse and the buttons giving the option to listen or make a note.
+The display screen shows the verse that was confirmed by the user on the last screen, [utilizing exiting Quran API.](https://github.com/omarkhan1/ProofPlus/blob/de68ecdce77d102e885b9733572f64f9d12ef592/frontend2/app/src/main/java/edu/umich/anauman/quranai/SendAudio.kt#L47-L49) The user has options to read, listen, or make a note about the verse. All these options are clear to the user by the placement of the large text displaying the verse and the buttons giving the option to listen or make a note.
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/ReaderViewActivity.kt#L17)
 
