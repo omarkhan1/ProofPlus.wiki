@@ -55,4 +55,4 @@ This model is trained from existing Quran recordings, and used to compare the re
 The backend contains an array that stores the count of verses from the beginning of Quran to the start of each chapter. This offset array is used to convert category index as model output, which is one integer, into appropriate chapter and verse numbers.
 
 ### Recommendation model
-The model collects the verses recorded by all users, and judge their popularity. Then, the system will recommend some verses for users to select, based on relative popularity and the progress of Islamic calendar, on which Quran reciting is based.
+The click numbers for each verse, as well as the emails of people who enroll in weekly newsfeed, is stored in the database. On each weekend, the backend [retrieves the necessary information from it](https://github.com/omarkhan1/ProofPlus/blob/main/email_feature/sender.py#L55) and [send emails to users who have registered,](https://github.com/omarkhan1/ProofPlus/blob/main/email_feature/sender.py#L71)
