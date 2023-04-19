@@ -26,7 +26,7 @@ The block diagram is based on the above description of components.
 There are three pages, each feature a component. The signal sent from the back end always triggers a switch to the next page, while user can always manually switch back to recorder page.
 
 ### Front Page
-There are two components in the front page. There is an audio recorder to record audio of Quran recitation, which is fed to the backend for audio matching and further processes. In addition, there will also be recommendations below it based on the most recited verse in the area.
+There are two components in the front page. There is an audio recorder to record audio of Quran recitation, whose recorded content is [fed to the backend for audio matching and further processes.](https://github.com/omarkhan1/ProofPlus/blob/de68ecdce77d102e885b9733572f64f9d12ef592/frontend2/app/src/main/java/edu/umich/anauman/quranai/SendAudio.kt#L17-L42) In addition, there will also be recommendations below it based on the most recited verse in the area.
 
 #### Specifications for Audio Recorder
 * In skeletal version, it is simply implemented with Android APIs and system recorder.
