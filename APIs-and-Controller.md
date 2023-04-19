@@ -4,12 +4,15 @@ To ensure seamless communication between the front-end and the engine, our appli
 
 ## Quran API
 This API provides access to a large database of information related to the Quran, including verse translations, audio recitations, and related metadata. The API supports various query parameters that allow users to retrieve information on specific verses, including the verse text, chapter, and translation information. This API is used to provide the Arabic text for each verse that the model returns and to get the verse number between 0 and 6236 when given a chapter and verse number.
+https://github.com/omarkhan1/ProofPlus/blob/8eb32a0d15225c6e634f02a2188960c60f966d87/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L279-#L283
 
 ## Add Email (`GET` at https://email-client.herokuapp.com/email)
 Takes as input json of the form ```{"email": email_id}```, where `email_id` is a string storing the email that one wants to add to the database for storing emails for sending weekly emails about the most popular verses of the week. The API should return `null` when called correctly.
+https://github.com/omarkhan1/ProofPlus/blob/8eb32a0d15225c6e634f02a2188960c60f966d87/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L105-#L134
 
 ## Increase Verse Count (`POST` at https://email-client.herokuapp.com/verse)
 Takes as input json of the form ```{"verse": verse_id}```, where `verse_id` is an int storing the verse number (between 0 and 6236) that the user has clicked on. This then increments the count for that verse in the database for storing verse counts so that it can be seen at the end of the week which verses have been the post popular. The API should return `null` when called correctly.
+https://github.com/omarkhan1/ProofPlus/blob/8eb32a0d15225c6e634f02a2188960c60f966d87/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L283-#L295
 
 ## Predict Verse (`POST` at https://proof-plus.herokuapp.com/predict)
 Takes as input a an mp3 file of a user's recitation. The machine learning model is then run on the file to predict what verse it is, and the model returns the three most probable verses with their associated probabilities. An example of a successful output is
