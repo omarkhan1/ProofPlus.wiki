@@ -12,9 +12,9 @@ Figma Prototype: https://www.figma.com/file/pNVDkRF3nW8ijwaXnkjfih/Prototyping-i
 
 The record screen includes the app name, logo, and a clear mic button.
 
-To record, the user simply [hits the mic button](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L138-L146). Then the phone will [request permission](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L76-L79) to record from the user, and [start recording.](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L337-L370)
+To record, the user simply [hits the mic button](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L138). Then the phone will [request permission](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L76) to record from the user, and [start recording.](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L337)
 
-Once the user starts recording, a red dot shows up on the screen next to a timer that [shows the elapsed time,](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L393-L396) along with a red square to stop the recording. After they hit the button, it gets grayed out and only the stop button is able to be clicked. In our usability tests, we found that users had issues with figuring out whether or not to hold the button and how to even start recording. To make the recording process as easy as possible, we removed the other content on the page and put a single button for the mic. Removing the clutter of text and buttons on the screen should resolve the issues our users were having.
+Once the user starts recording, a red dot shows up on the screen next to a timer that [shows the elapsed time,](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L393) along with a red square to stop the recording. After they hit the button, it gets grayed out and only the stop button is able to be clicked. In our usability tests, we found that users had issues with figuring out whether or not to hold the button and how to even start recording. To make the recording process as easy as possible, we removed the other content on the page and put a single button for the mic. Removing the clutter of text and buttons on the screen should resolve the issues our users were having.
 
 After the recording is finished, a screen pops up that notifies the user that the audio is being processed. There are also recommended verses that show up on the screen while the user waits for the processing.
 
@@ -24,7 +24,7 @@ After the recording is finished, a screen pops up that notifies the user that th
 
 ![image](https://user-images.githubusercontent.com/73867753/226404305-2db47c04-a4b3-43c9-9286-c2a699644ffa.png)
 
-After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88-L116) with the maximum number being three. Each item is displayed with both chapter and verse number, and a snippet for its beginning. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
+After the audio is done being processed, the screen will [show the top matches to the audio recording in a popup,](https://github.com/omarkhan1/ProofPlus/blob/main/frontend2/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L88) with the maximum number being three. Each item is displayed with both chapter and verse number, and a snippet for its beginning. If they selected the wrong verse, they have the option to go back to the list and select another verse. Once the verse has been confirmed, they are brought to the last screen.
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L155)
 
@@ -32,7 +32,7 @@ After the audio is done being processed, the screen will [show the top matches t
 
 ![image](https://user-images.githubusercontent.com/73867753/226404564-2bad76a8-70f1-487e-826f-7d40c471208c.png)
 
-The display screen shows the verse that was confirmed by the user on the last screen, [utilizing exiting Quran API.](https://github.com/omarkhan1/ProofPlus/blob/de68ecdce77d102e885b9733572f64f9d12ef592/frontend2/app/src/main/java/edu/umich/anauman/quranai/SendAudio.kt#L47-L49) The user has options to read, listen, or make a note about the verse. All these options are clear to the user by the placement of the large text displaying the verse and the buttons giving the option to listen or make a note.
+The display screen shows the verse that was confirmed by the user on the last screen, [utilizing exiting Quran API.](https://github.com/omarkhan1/ProofPlus/blob/de68ecdce77d102e885b9733572f64f9d12ef592/frontend2/app/src/main/java/edu/umich/anauman/quranai/SendAudio.kt#L47) The user has options to read, listen, or make a note about the verse. All these options are clear to the user by the placement of the large text displaying the verse and the buttons giving the option to listen or make a note.
 
 [Code](https://github.com/omarkhan1/ProofPlus/blob/23f356b28f457ca53d9e14e6befbb460c868755f/QuranAI/app/src/main/java/edu/umich/anauman/quranai/ReaderViewActivity.kt#L17)
 
