@@ -39,7 +39,9 @@ The recommended verses are pushed by the back end. When users click on them, the
 * Skeletal: the display should be right-to-left, but the logic outside text display (i.e. button placement) must still be left-to-right.
 * Diacritics, not commonly used in most modern Arabic texts, must be correctly displayed in MVP.
 
-Main difficulties of both pages are display of Classical Arabic script. I am not sure if existing Android widgets and OpenType fonts may be used to give a satisfyingly enough typography, and if not, the implementation of TeX Quran package (https://ctan.org/pkg/quran) may be used as a reference.
+Main difficulties of both pages are display of Classical Arabic script. Fortunately, existing web browsers can already solve the challenge, so it is used in our product.
+
+When user clicks on a verse, [a message is sent to the backend](https://github.com/omarkhan1/ProofPlus/blob/main/QuranAI/app/src/main/java/edu/umich/anauman/quranai/MainActivity.kt#L283) to generate the popularity data of each verse.
 
 ## Backend
 ### Voice comparison model
@@ -55,4 +57,6 @@ This model is trained from existing Quran recordings, and used to compare the re
 The backend contains an array that stores the count of verses from the beginning of Quran to the start of each chapter. This offset array is used to convert category index as model output, which is one integer, into appropriate chapter and verse numbers.
 
 ### Recommendation model
+When user clicks on a verse, [a message is received](https://github.com/omarkhan1/ProofPlus/blob/main/email_feature/app.py#L29) to increase the popularity count of the verse.
+
 The click numbers for each verse, as well as the emails of people who enroll in weekly newsfeed, is stored in the database. On each weekend, the backend [retrieves the necessary information from it](https://github.com/omarkhan1/ProofPlus/blob/main/email_feature/sender.py#L55) and [send emails to users who have registered,](https://github.com/omarkhan1/ProofPlus/blob/main/email_feature/sender.py#L71)
